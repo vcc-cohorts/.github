@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The VCC Standard
+    url: https://github.com/indicaindependent/vcc/blob/main/STANDARD.md
+    about: The rules every VCC release follows.
+  - name: Security problem
+    url: https://github.com/vcc-cohorts/.github/blob/main/SECURITY.md
+    about: Report it privately. Please don't open a public issue.

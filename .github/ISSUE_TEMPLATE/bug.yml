@@ -1,0 +1,29 @@
+name: Something's broken
+description: Report a bug or something that doesn't work as described.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+      description: Steps to make it happen again.
+      placeholder: "1. Open...\n2. Click...\n3. See..."
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version or release you used, if you know it.
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send
+      options:
+        - label: I removed any keys, tokens, passwords, emails or personal details from this report.
+          required: true
