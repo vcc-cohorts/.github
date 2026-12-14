@@ -12,7 +12,7 @@ public as a sanitized snapshot, and only with its cohort's OK.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vcc-cohorts/.github/main/assets/flow-light.svg">
-  <img src="https://raw.githubusercontent.com/vcc-cohorts/.github/main/assets/flow-dark.svg" alt="How a cohort project moves: 1 build in a private repo in this org, 2 sanitize, 3 public snapshot in indicaindependent/vcc-cohorts with the cohort's OK, 4 release with a VCC catalog number on the Release Board." width="100%">
+  <img src="https://raw.githubusercontent.com/vcc-cohorts/.github/main/assets/flow-dark.svg" alt="How a cohort project moves: 1 build in a private repo in this org, 2 sanitize, 3 public snapshot in vcc-cohorts/cohorts-public with the cohort's OK, 4 release with a VCC catalog number on the Release Board." width="100%">
 </picture>
 
 ### Where things are
@@ -20,7 +20,7 @@ public as a sanitized snapshot, and only with its cohort's OK.
 | Looking for | Go here |
 |---|---|
 | Released software, with dates and links | [The Release Board](https://github.com/indicaindependent/vcc/blob/main/BOARD.md) |
-| Cohort projects, public snapshots | [indicaindependent/vcc-cohorts](https://github.com/indicaindependent/vcc-cohorts) |
+| Cohort projects, public snapshots | [vcc-cohorts/cohorts-public](https://github.com/vcc-cohorts/cohorts-public) |
 | The rules every release follows | [The VCC Standard](https://github.com/indicaindependent/vcc/blob/main/STANDARD.md) |
 | The VCC hub | [indicaindependent/vcc](https://github.com/indicaindependent/vcc) |
 | The builder's companion agent | [VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator) |
